@@ -1,4 +1,4 @@
-FROM geosolutionsit/geoserver:2.28.6@sha256:a9556e4dbf5bc728ae178ae553a4337dd2b0419cbd33674d3f41531dc2fc86d9
+FROM geosolutionsit/geoserver:3.0.2@sha256:0cfe1aec70db183635a58ddea8d4a1bd414366d746ffb4c680a4ac5fe41ad542
 
 LABEL org.opencontainers.image.title="Geoserver"
 LABEL org.opencontainers.image.description="Geoserver, customized with additional plugins for the MobiData BW IPL"
