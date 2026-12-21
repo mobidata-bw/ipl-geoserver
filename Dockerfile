@@ -1,4 +1,4 @@
-FROM docker.osgeo.org/geoserver:3.0.3@sha256:eeae96c4d1d38602bdfe1b97b4a1511564d9666b35a8e254a01da468ea0cd988
+FROM docker.osgeo.org/geoserver:3.0.3
 
 LABEL org.opencontainers.image.title="Geoserver"
 LABEL org.opencontainers.image.description="Geoserver, customized with additional plugins for the MobiData BW IPL"
